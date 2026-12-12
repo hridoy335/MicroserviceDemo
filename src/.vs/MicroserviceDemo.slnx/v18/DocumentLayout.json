@@ -1,12 +1,203 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\MicroserviceDemo\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\catalog.api\\context\\catalogdbcontextseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\context\\catalogdbcontextseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\catalog.api\\controllers\\catalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\controllers\\catalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\catalog.api\\hostingservice\\apphostedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\hostingservice\\apphostedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\catalog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\catalog.api\\manager\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\manager\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\catalog.api\\interfaces\\manager\\iproductmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\interfaces\\manager\\iproductmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\catalog.api\\interfaces\\repository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\interfaces\\repository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\catalog.api\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\catalog.api\\context\\catalogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\context\\catalogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\catalog.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\catalog.api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA953C24-AE27-4A95-BE84-F1DB2E4AC94A}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppHostedService.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\HostingService\\AppHostedService.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\HostingService\\AppHostedService.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\HostingService\\AppHostedService.cs",
+              "RelativeToolTip": "Catalog.API\\HostingService\\AppHostedService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T05:25:17.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CatalogDbContextSeed.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Context\\CatalogDbContextSeed.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Context\\CatalogDbContextSeed.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Context\\CatalogDbContextSeed.cs",
+              "RelativeToolTip": "Catalog.API\\Context\\CatalogDbContextSeed.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T05:17:06.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Program.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Program.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Program.cs",
+              "RelativeToolTip": "Catalog.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T04:52:13.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Interfaces\\Repository\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Interfaces\\Repository\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Interfaces\\Repository\\IProductRepository.cs",
+              "RelativeToolTip": "Catalog.API\\Interfaces\\Repository\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T17:57:38.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Repository\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "Catalog.API\\Repository\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T17:56:04.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductManager.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Manager\\ProductManager.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Manager\\ProductManager.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Manager\\ProductManager.cs",
+              "RelativeToolTip": "Catalog.API\\Manager\\ProductManager.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAASwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T17:11:40.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductManager.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Interfaces\\Manager\\IProductManager.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Interfaces\\Manager\\IProductManager.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Interfaces\\Manager\\IProductManager.cs",
+              "RelativeToolTip": "Catalog.API\\Interfaces\\Manager\\IProductManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T17:08:20.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CatalogDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Context\\CatalogDbContext.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Context\\CatalogDbContext.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Context\\CatalogDbContext.cs",
+              "RelativeToolTip": "Catalog.API\\Context\\CatalogDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T16:48:18.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Models\\Product.cs",
+              "RelativeToolTip": "Catalog.API\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T16:45:38.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Catalog.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\appsettings.json",
+              "RelativeToolTip": "Catalog.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-11T16:43:47.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CatalogController.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Controllers\\CatalogController.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Controllers\\CatalogController.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Catalog.API\\Controllers\\CatalogController.cs",
+              "RelativeToolTip": "Catalog.API\\Controllers\\CatalogController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvxwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T15:47:46.689Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

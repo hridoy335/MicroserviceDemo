@@ -1,0 +1,16 @@
+cat > .gitignore <<'EOF'
+# Visual Studio
+.vs/
+**/.vs/
+
+# .NET Build files
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Logs
+*.log
+EOF
