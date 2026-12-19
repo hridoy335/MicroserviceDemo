@@ -27,9 +27,7 @@ namespace Discount.GrpcApi.Services
             {
                 throw new RpcException(new Status(StatusCode.NotFound, $"Discount with ProductId={request.ProductId} is not found."));
             }
-           // _logger.LogInformation("Discount is retrieved for ProductId : {productId}, Amount : {amount}", coupon.ProductId, coupon.Amount);
             return _mapper.Map<CouponRequest>(coupon);
-           // return new CouponRequest { ProductId = coupon.ProductId, ProductName = coupon.ProductName, Description = coupon.Description, Amount = coupon.Amount };
         }
 
 

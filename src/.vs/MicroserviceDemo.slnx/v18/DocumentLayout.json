@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{31F705B4-D9B1-477D-A32D-2ED549EDE494}|Discount.GrpcApi\\Discount.GrpcApi.csproj|solutionrelative:discount.grpcapi\\services\\discountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{56183DE9-650F-4F69-9D9B-7CC916DC91C1}|Basket.API\\Basket.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\basket.api\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56183DE9-650F-4F69-9D9B-7CC916DC91C1}|Basket.API\\Basket.API.csproj|solutionrelative:basket.api\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{31F705B4-D9B1-477D-A32D-2ED549EDE494}|Discount.GrpcApi\\Discount.GrpcApi.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\discount.grpcapi\\protos\\discount.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
       "RelativeMoniker": "D:0:0:{31F705B4-D9B1-477D-A32D-2ED549EDE494}|Discount.GrpcApi\\Discount.GrpcApi.csproj|solutionrelative:discount.grpcapi\\protos\\discount.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
@@ -17,10 +21,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{31F705B4-D9B1-477D-A32D-2ED549EDE494}|Discount.GrpcApi\\Discount.GrpcApi.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\discount.grpcapi\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{31F705B4-D9B1-477D-A32D-2ED549EDE494}|Discount.GrpcApi\\Discount.GrpcApi.csproj|solutionrelative:discount.grpcapi\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56183DE9-650F-4F69-9D9B-7CC916DC91C1}|Basket.API\\Basket.API.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\basket.api\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{56183DE9-650F-4F69-9D9B-7CC916DC91C1}|Basket.API\\Basket.API.csproj|solutionrelative:basket.api\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{31F705B4-D9B1-477D-A32D-2ED549EDE494}|Discount.GrpcApi\\Discount.GrpcApi.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\discount.grpcapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -58,7 +58,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "discount.proto",
               "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Discount.GrpcApi\\Protos\\discount.proto",
               "RelativeDocumentMoniker": "Discount.GrpcApi\\Protos\\discount.proto",
@@ -84,7 +84,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Coupon.cs",
               "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Discount.GrpcApi\\Models\\Coupon.cs",
               "RelativeDocumentMoniker": "Discount.GrpcApi\\Models\\Coupon.cs",
@@ -97,7 +97,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "MappingProfile.cs",
               "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Discount.GrpcApi\\Mapping\\MappingProfile.cs",
               "RelativeDocumentMoniker": "Discount.GrpcApi\\Mapping\\MappingProfile.cs",
@@ -167,7 +167,7 @@
               "RelativeDocumentMoniker": "Discount.GrpcApi\\Services\\DiscountService.cs",
               "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Discount.GrpcApi\\Services\\DiscountService.cs",
               "RelativeToolTip": "Discount.GrpcApi\\Services\\DiscountService.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAIAwwB4AAAALAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAIAwwCAAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T04:21:04.865Z",
               "EditorCaption": ""
@@ -187,13 +187,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "BasketController.cs",
               "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Basket.API\\Controllers\\BasketController.cs",
               "RelativeDocumentMoniker": "Basket.API\\Controllers\\BasketController.cs",
               "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Basket.API\\Controllers\\BasketController.cs",
               "RelativeToolTip": "Basket.API\\Controllers\\BasketController.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAADwvz4AAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAADwvzEAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T04:17:26.364Z",
               "EditorCaption": ""
