@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="Basket.API/Basket.API.csproj" Id="56183de9-650f-4f69-9d9b-7cc916dc91c1" />
   <Project Path="Catalog.API/Catalog.API.csproj" Id="ca953c24-ae27-4a95-be84-f1db2e4ac94a" />
+  <Project Path="Discount.API/Discount.API.csproj" Id="97ecf647-f6cf-44df-8ea1-becbee9ee7bf" />
+  <Project Path="Discount.GrpcApi/Discount.GrpcApi.csproj" Id="31f705b4-d9b1-477d-a32d-2ed549ede494" />
 </Solution>

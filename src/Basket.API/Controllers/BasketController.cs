@@ -1,4 +1,5 @@
-﻿using Basket.API.Models;
+﻿using Basket.API.GrpcServices;
+using Basket.API.Models;
 using Basket.API.Repositories;
 using CoreApiResponse;
 using Microsoft.AspNetCore.Http;
@@ -11,11 +12,14 @@ namespace Basket.API.Controllers
     [ApiController]
     public class BasketController : BaseController
     {
-        private readonly IBasketRepository _basketRepository; 
+        private readonly IBasketRepository _basketRepository;
+        private readonly DiscountGrpcService _discountGrpcService; 
 
-        public BasketController(IBasketRepository basketRepository)
+        public BasketController(IBasketRepository basketRepository, 
+            DiscountGrpcService discountGrpcService)
         {
             _basketRepository = basketRepository;
+            _discountGrpcService = discountGrpcService;
         }
 
         [HttpGet]
@@ -44,8 +48,17 @@ namespace Basket.API.Controllers
         {
             try
             {
-                var updatedBasket = await _basketRepository.UpdateBasket(basket);
-                return CustomResult("Basket updated successfully", updatedBasket);
+                foreach(var item in basket.Items)
+                {
+                    var discount = await _discountGrpcService.GetDiscount(item.ProductId);
+                    if (discount != null)
+                    {
+                        item.Price -= discount.Amount;
+                    }
+                }
+                //var updatedBasket = await _basketRepository.UpdateBasket(basket);
+               // return CustomResult("Basket updated successfully", updatedBasket);
+               return CustomResult("Basket modified done.", await _basketRepository.UpdateBasket(basket));
             }
             catch (Exception ex)
             {
