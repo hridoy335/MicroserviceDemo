@@ -1,0 +1,36 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Ordering.Domain.Models;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Ordering.Infrastructure.Persistence
+{
+    public class OrderContextSeed
+    {
+        public static async Task Seed(ModelBuilder modelBuilder)
+        {
+            modelBuilder.Entity<Order>().HasData(
+                new Order()
+                {
+                    Id = 1,
+                    UserName = "roy",
+                    FirstName = "Hridoy",
+                    LastName = "Roy",
+                    EmailAddress = "roy@gmail.com",
+                    Address = "Dhaka",
+                    TotalPrice = 1000,
+                    CVV = "Test",
+                    CardName = "Test",
+                    CardNumber = "Test",
+                    Expiraton = "Test",
+                    PaymentMethod = 1,
+                    CreatedBy = "Test",
+                    CreatedDate = DateTime.Now,
+                    PhoneNumber = "01700000335",
+                }
+                );
+
+        }
+    }
+}
