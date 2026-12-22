@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.application\\models\\emailcredential.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|solutionrelative:ordering\\ordering.application\\models\\emailcredential.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A8765C72-1315-4A4F-BF7C-D11C27C66BA1}|Ordering\\Ordering.Infrastructure\\Ordering.Infrastructure.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.infrastructure\\mail\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A8765C72-1315-4A4F-BF7C-D11C27C66BA1}|Ordering\\Ordering.Infrastructure\\Ordering.Infrastructure.csproj|solutionrelative:ordering\\ordering.infrastructure\\mail\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.application\\contacts\\infrastructure\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|solutionrelative:ordering\\ordering.application\\contacts\\infrastructure\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.application\\models\\emailcredential.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|solutionrelative:ordering\\ordering.application\\models\\emailcredential.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.application\\models\\emailmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -46,11 +46,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "IEmailService.cs",
               "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Contacts\\Infrastructure\\IEmailService.cs",
               "RelativeDocumentMoniker": "Ordering\\Ordering.Application\\Contacts\\Infrastructure\\IEmailService.cs",
@@ -64,13 +64,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "EmailCredential.cs",
               "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Models\\EmailCredential.cs",
               "RelativeDocumentMoniker": "Ordering\\Ordering.Application\\Models\\EmailCredential.cs",
               "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Models\\EmailCredential.cs",
               "RelativeToolTip": "Ordering\\Ordering.Application\\Models\\EmailCredential.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T04:06:48.198Z",
               "EditorCaption": "",
@@ -78,13 +78,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "EmailService.cs",
               "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Infrastructure\\Mail\\EmailService.cs",
               "RelativeDocumentMoniker": "Ordering\\Ordering.Infrastructure\\Mail\\EmailService.cs",
               "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Infrastructure\\Mail\\EmailService.cs",
               "RelativeToolTip": "Ordering\\Ordering.Infrastructure\\Mail\\EmailService.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAqwBgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T04:06:06.048Z",
               "EditorCaption": "",
@@ -98,7 +98,7 @@
               "RelativeDocumentMoniker": "Ordering\\Ordering.Application\\Models\\EmailMessage.cs",
               "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Models\\EmailMessage.cs",
               "RelativeToolTip": "Ordering\\Ordering.Application\\Models\\EmailMessage.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T04:05:19.001Z",
               "EditorCaption": "",
@@ -115,7 +115,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T03:44:36.277Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -129,7 +128,6 @@
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T03:41:35.477Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -143,7 +141,6 @@
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-20T14:44:17.979Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -157,7 +154,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-20T14:44:16.883Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
