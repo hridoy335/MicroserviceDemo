@@ -19,7 +19,8 @@ namespace Ordering.Infrastructure.Persistence
                     LastName = "Roy",
                     EmailAddress = "roy@gmail.com",
                     Address = "Dhaka",
-                    TotalPrice = 1000,
+                    TotalPrice = 100,
+                    City = "Dhaka",
                     CVV = "Test",
                     CardName = "Test",
                     CardNumber = "Test",
@@ -27,7 +28,9 @@ namespace Ordering.Infrastructure.Persistence
                     PaymentMethod = 1,
                     CreatedBy = "Test",
                     CreatedDate = DateTime.Now,
-                    PhoneNumber = "01700000335",
+                    PhoneNumber = "01700000000",
+                    State = "Test",
+                    ZipCode = "Test"
                 }
                 );
 
