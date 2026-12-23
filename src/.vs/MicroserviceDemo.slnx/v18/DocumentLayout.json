@@ -3,28 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A8765C72-1315-4A4F-BF7C-D11C27C66BA1}|Ordering\\Ordering.Infrastructure\\Ordering.Infrastructure.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.infrastructure\\migrations\\20261223032737_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A8765C72-1315-4A4F-BF7C-D11C27C66BA1}|Ordering\\Ordering.Infrastructure\\Ordering.Infrastructure.csproj|solutionrelative:ordering\\ordering.infrastructure\\migrations\\20261223032737_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.application\\features\\orders\\queries\\getordersbyusername\\ordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|solutionrelative:ordering\\ordering.application\\features\\orders\\queries\\getordersbyusername\\ordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A8765C72-1315-4A4F-BF7C-D11C27C66BA1}|Ordering\\Ordering.Infrastructure\\Ordering.Infrastructure.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.infrastructure\\migrations\\orderdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A8765C72-1315-4A4F-BF7C-D11C27C66BA1}|Ordering\\Ordering.Infrastructure\\Ordering.Infrastructure.csproj|solutionrelative:ordering\\ordering.infrastructure\\migrations\\orderdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.application\\features\\orders\\commands\\createorder\\createordercommonvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|solutionrelative:ordering\\ordering.application\\features\\orders\\commands\\createorder\\createordercommonvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C20740DC-296F-4817-8396-1E5309FF038E}|Ordering\\Ordering.Api\\Ordering.Api.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.api\\ordering.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{C20740DC-296F-4817-8396-1E5309FF038E}|Ordering\\Ordering.Api\\Ordering.Api.csproj|solutionrelative:ordering\\ordering.api\\ordering.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.application\\features\\orders\\commands\\updateorder\\updateordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|solutionrelative:ordering\\ordering.application\\features\\orders\\commands\\updateorder\\updateordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A8765C72-1315-4A4F-BF7C-D11C27C66BA1}|Ordering\\Ordering.Infrastructure\\Ordering.Infrastructure.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.infrastructure\\ordering.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{A8765C72-1315-4A4F-BF7C-D11C27C66BA1}|Ordering\\Ordering.Infrastructure\\Ordering.Infrastructure.csproj|solutionrelative:ordering\\ordering.infrastructure\\ordering.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.application\\features\\orders\\commands\\createorder\\createordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|solutionrelative:ordering\\ordering.application\\features\\orders\\commands\\createorder\\createordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6EAB19D8-D5F4-4DB9-911D-3F60027C220F}|Ordering\\Ordering.Domain\\Ordering.Domain.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.domain\\ordering.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{6EAB19D8-D5F4-4DB9-911D-3F60027C220F}|Ordering\\Ordering.Domain\\Ordering.Domain.csproj|solutionrelative:ordering\\ordering.domain\\ordering.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{6EAB19D8-D5F4-4DB9-911D-3F60027C220F}|Ordering\\Ordering.Domain\\Ordering.Domain.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.domain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EAB19D8-D5F4-4DB9-911D-3F60027C220F}|Ordering\\Ordering.Domain\\Ordering.Domain.csproj|solutionrelative:ordering\\ordering.domain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.application\\ordering.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{D2AF82E7-2C3F-4477-86CF-A373B2767970}|Ordering\\Ordering.Application\\Ordering.Application.csproj|solutionrelative:ordering\\ordering.application\\ordering.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{C20740DC-296F-4817-8396-1E5309FF038E}|Ordering\\Ordering.Api\\Ordering.Api.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C20740DC-296F-4817-8396-1E5309FF038E}|Ordering\\Ordering.Api\\Ordering.Api.csproj|solutionrelative:ordering\\ordering.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C20740DC-296F-4817-8396-1E5309FF038E}|Ordering\\Ordering.Api\\Ordering.Api.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C20740DC-296F-4817-8396-1E5309FF038E}|Ordering\\Ordering.Api\\Ordering.Api.csproj|solutionrelative:ordering\\ordering.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C20740DC-296F-4817-8396-1E5309FF038E}|Ordering\\Ordering.Api\\Ordering.Api.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.api\\controllers\\ordecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C20740DC-296F-4817-8396-1E5309FF038E}|Ordering\\Ordering.Api\\Ordering.Api.csproj|solutionrelative:ordering\\ordering.api\\controllers\\ordecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C20740DC-296F-4817-8396-1E5309FF038E}|Ordering\\Ordering.Api\\Ordering.Api.csproj|c:\\users\\sobita\\downloads\\dev_project\\microservice\\microservicedemo\\src\\ordering\\ordering.api\\ordering.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{C20740DC-296F-4817-8396-1E5309FF038E}|Ordering\\Ordering.Api\\Ordering.Api.csproj|solutionrelative:ordering\\ordering.api\\ordering.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,91 +46,132 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "OrderDbContextModelSnapshot.cs",
-              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Infrastructure\\Migrations\\OrderDbContextModelSnapshot.cs",
-              "RelativeDocumentMoniker": "Ordering\\Ordering.Infrastructure\\Migrations\\OrderDbContextModelSnapshot.cs",
-              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Infrastructure\\Migrations\\OrderDbContextModelSnapshot.cs",
-              "RelativeToolTip": "Ordering\\Ordering.Infrastructure\\Migrations\\OrderDbContextModelSnapshot.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "OrderVm.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Features\\Orders\\Queries\\GetOrdersByUserName\\OrderVm.cs",
+              "RelativeDocumentMoniker": "Ordering\\Ordering.Application\\Features\\Orders\\Queries\\GetOrdersByUserName\\OrderVm.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Features\\Orders\\Queries\\GetOrdersByUserName\\OrderVm.cs",
+              "RelativeToolTip": "Ordering\\Ordering.Application\\Features\\Orders\\Queries\\GetOrdersByUserName\\OrderVm.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAywBMAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T03:28:24.519Z",
+              "WhenOpened": "2026-12-23T04:15:37.142Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "20261223032737_Initial.cs",
-              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Infrastructure\\Migrations\\20261223032737_Initial.cs",
-              "RelativeDocumentMoniker": "Ordering\\Ordering.Infrastructure\\Migrations\\20261223032737_Initial.cs",
-              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Infrastructure\\Migrations\\20261223032737_Initial.cs",
-              "RelativeToolTip": "Ordering\\Ordering.Infrastructure\\Migrations\\20261223032737_Initial.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAqwAoAAAAaAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "UpdateOrderCommand.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Features\\Orders\\Commands\\UpdateOrder\\UpdateOrderCommand.cs",
+              "RelativeDocumentMoniker": "Ordering\\Ordering.Application\\Features\\Orders\\Commands\\UpdateOrder\\UpdateOrderCommand.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Features\\Orders\\Commands\\UpdateOrder\\UpdateOrderCommand.cs",
+              "RelativeToolTip": "Ordering\\Ordering.Application\\Features\\Orders\\Commands\\UpdateOrder\\UpdateOrderCommand.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwBgAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T03:27:38.24Z",
+              "WhenOpened": "2026-12-23T04:14:53.748Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Domain\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Ordering\\Ordering.Domain\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Domain\\Models\\Order.cs",
+              "RelativeToolTip": "Ordering\\Ordering.Domain\\Models\\Order.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T04:14:28.21Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Ordering.Infrastructure",
-              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Infrastructure\\Ordering.Infrastructure.csproj",
-              "RelativeDocumentMoniker": "Ordering\\Ordering.Infrastructure\\Ordering.Infrastructure.csproj",
-              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Infrastructure\\Ordering.Infrastructure.csproj",
-              "RelativeToolTip": "Ordering\\Ordering.Infrastructure\\Ordering.Infrastructure.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-23T03:26:50.005Z",
+              "Title": "CreateOrderCommand.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Features\\Orders\\Commands\\CreateOrder\\CreateOrderCommand.cs",
+              "RelativeDocumentMoniker": "Ordering\\Ordering.Application\\Features\\Orders\\Commands\\CreateOrder\\CreateOrderCommand.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Features\\Orders\\Commands\\CreateOrder\\CreateOrderCommand.cs",
+              "RelativeToolTip": "Ordering\\Ordering.Application\\Features\\Orders\\Commands\\CreateOrder\\CreateOrderCommand.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwBIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T04:14:13.26Z",
               "EditorCaption": "",
-              "OwnerCaption": "Ordering.Infrastructure"
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Ordering.Domain",
-              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Domain\\Ordering.Domain.csproj",
-              "RelativeDocumentMoniker": "Ordering\\Ordering.Domain\\Ordering.Domain.csproj",
-              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Domain\\Ordering.Domain.csproj",
-              "RelativeToolTip": "Ordering\\Ordering.Domain\\Ordering.Domain.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-23T03:26:48.915Z",
+              "DocumentIndex": 1,
+              "Title": "CreateOrderCommonValidation.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Features\\Orders\\Commands\\CreateOrder\\CreateOrderCommonValidation.cs",
+              "RelativeDocumentMoniker": "Ordering\\Ordering.Application\\Features\\Orders\\Commands\\CreateOrder\\CreateOrderCommonValidation.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Features\\Orders\\Commands\\CreateOrder\\CreateOrderCommonValidation.cs",
+              "RelativeToolTip": "Ordering\\Ordering.Application\\Features\\Orders\\Commands\\CreateOrder\\CreateOrderCommonValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T04:14:11.582Z",
               "EditorCaption": "",
-              "OwnerCaption": "Ordering.Domain"
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Ordering.Application",
-              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Ordering.Application.csproj",
-              "RelativeDocumentMoniker": "Ordering\\Ordering.Application\\Ordering.Application.csproj",
-              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Application\\Ordering.Application.csproj",
-              "RelativeToolTip": "Ordering\\Ordering.Application\\Ordering.Application.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-23T03:26:39.423Z",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Ordering\\Ordering.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Api\\Program.cs",
+              "RelativeToolTip": "Ordering\\Ordering.Api\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T04:02:57.017Z",
               "EditorCaption": "",
-              "OwnerCaption": "Ordering.Application"
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
+              "Title": "OrdeController.cs",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Api\\Controllers\\OrdeController.cs",
+              "RelativeDocumentMoniker": "Ordering\\Ordering.Api\\Controllers\\OrdeController.cs",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Api\\Controllers\\OrdeController.cs",
+              "RelativeToolTip": "Ordering\\Ordering.Api\\Controllers\\OrdeController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAUwGIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T03:58:31.864Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Ordering.Api",
               "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Api\\Ordering.Api.csproj",
               "RelativeDocumentMoniker": "Ordering\\Ordering.Api\\Ordering.Api.csproj",
               "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Api\\Ordering.Api.csproj",
               "RelativeToolTip": "Ordering\\Ordering.Api\\Ordering.Api.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-23T03:26:34.601Z",
+              "WhenOpened": "2026-12-23T03:56:56.14Z",
               "EditorCaption": "",
               "OwnerCaption": "Ordering.Api"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Ordering\\Ordering.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\SOBITA\\Downloads\\Dev_Project\\Microservice\\MicroserviceDemo\\src\\Ordering\\Ordering.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Ordering\\Ordering.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-23T03:56:40.207Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
