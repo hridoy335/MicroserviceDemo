@@ -1,7 +1,10 @@
-﻿using Basket.API.GrpcServices;
+﻿using AutoMapper;
+using Basket.API.GrpcServices;
 using Basket.API.Models;
 using Basket.API.Repositories;
 using CoreApiResponse;
+using EventBus.Messages.Events;
+using MassTransit;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using System.Net;
@@ -13,13 +16,19 @@ namespace Basket.API.Controllers
     public class BasketController : BaseController
     {
         private readonly IBasketRepository _basketRepository;
-        private readonly DiscountGrpcService _discountGrpcService; 
+        private readonly DiscountGrpcService _discountGrpcService;
+
+        private readonly IPublishEndpoint _publishEndpoint;
+
+        IMapper _mapper;
 
         public BasketController(IBasketRepository basketRepository, 
-            DiscountGrpcService discountGrpcService)
+            DiscountGrpcService discountGrpcService, IPublishEndpoint publishEndpoint, IMapper mapper)
         {
             _basketRepository = basketRepository;
             _discountGrpcService = discountGrpcService;
+            _publishEndpoint = publishEndpoint;
+            _mapper = mapper;
         }
 
         [HttpGet]
@@ -79,6 +88,27 @@ namespace Basket.API.Controllers
             {
                 return CustomResult($"An error occurred while deleting the basket: {ex.Message}", null, HttpStatusCode.InternalServerError);
             }
+        }
+
+
+        [HttpPost]
+        [ProducesResponseType(typeof(BasketCheckout), (int)HttpStatusCode.OK)]
+        public async Task<IActionResult> Checkout([FromBody] BasketCheckout basketCheckout)
+        {
+            var basket = await _basketRepository.GetBasket(basketCheckout.UserName);
+            if (basket == null)
+            {
+                return CustomResult("Basket not found", null, HttpStatusCode.NotFound);
+            }
+
+            // send checkout event to rabbitmq
+            var eventMessage= _mapper.Map<BasketCheckoutEvent>(basketCheckout);
+            eventMessage.TotalPrice = basket.TotalPrice;
+            await _publishEndpoint.Publish(eventMessage);
+
+            // remove the basket
+            await _basketRepository.DeleteBasket(basketCheckout.UserName);
+            return CustomResult("Order has been placed successfully", null);
         }
 
     }

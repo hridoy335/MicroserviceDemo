@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="BuildingBlocks/EventBus.Messages/EventBus.Messages.csproj" Id="d24868e6-5e41-4422-a13a-17ab83aaa3b6" />
+  </Folder>
   <Folder Name="/Ordering/">
     <Project Path="Ordering/Ordering.Api/Ordering.Api.csproj" Id="c20740dc-296f-4817-8396-1e5309ff038e" />
     <Project Path="Ordering/Ordering.Application/Ordering.Application.csproj" Id="d2af82e7-2c3f-4477-86cf-a373b2767970" />
