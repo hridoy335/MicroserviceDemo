@@ -7,7 +7,6 @@ namespace Ordering.Application.Features.Orders.Commands.CreateOrder
 {
     public class CreateOrderCommand: IRequest<bool>
     {
-        public int Id { get; set; }
         public string UserName { get; set; }
         public decimal TotalPrice { get; set; }
 
