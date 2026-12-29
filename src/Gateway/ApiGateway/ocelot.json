@@ -11,13 +11,14 @@
       ],
       "UpstreamPathTemplate": "/api/Catalog/{everything}",
       "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
-      "RateLimitOptions": {
-        "ClientWhitelist": [ "postman" ],
-        "EnableRateLimiting": true,
-        "Period": "3s",
-        "PeriodTimespan": 1,
-        "Limit": 1
-      }
+      //"RateLimitOptions": {
+      //  "ClientWhitelist": [ "postman" ],
+      //  "EnableRateLimiting": true,
+      //  "Period": "3s",
+      //  "PeriodTimespan": 1,
+      //  "Limit": 1
+      //},
+      "Key": "catalogdetails"
 
     },
     {
@@ -33,7 +34,7 @@
       "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ]
     },
     {
-      "DownstreamPathTemplate": "/api/Ordering/{everything}",
+      "DownstreamPathTemplate": "/api/discount/{everything}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
@@ -41,9 +42,35 @@
           "Port": 5003
         }
       ],
+      "UpstreamPathTemplate": "/api/discount/{everything}",
+      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+      "Key": "discountdetails"
+    },
+    {
+      "DownstreamPathTemplate": "/api/Ordering/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5010
+        }
+      ],
       "UpstreamPathTemplate": "/api/Ordering/{everything}",
       "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ]
     }
+  ],
+
+  "Aggregates": [
+
+    {
+      "UpstreamPathTemplate": "/api/details?id={id}",
+      "RouteKeys": [
+        "catalogdetails",
+        "discountdetails"
+
+      ]
+    }
+
   ],
 
   "GlobalConfiguration": {
