@@ -1,3 +1,18 @@
 <Solution>
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="BuildingBlocks/EventBus.Messages/EventBus.Messages.csproj" Id="d24868e6-5e41-4422-a13a-17ab83aaa3b6" />
+  </Folder>
+  <Folder Name="/Gateway/">
+    <Project Path="Gateway/ApiGateway/ApiGateway.csproj" Id="dcfe4339-9c0d-45f7-90b2-6a8677b9b9f8" />
+  </Folder>
+  <Folder Name="/Ordering/">
+    <Project Path="Ordering/Ordering.Api/Ordering.Api.csproj" Id="c20740dc-296f-4817-8396-1e5309ff038e" />
+    <Project Path="Ordering/Ordering.Application/Ordering.Application.csproj" Id="d2af82e7-2c3f-4477-86cf-a373b2767970" />
+    <Project Path="Ordering/Ordering.Domain/Ordering.Domain.csproj" Id="6eab19d8-d5f4-4db9-911d-3f60027c220f" />
+    <Project Path="Ordering/Ordering.Infrastructure/Ordering.Infrastructure.csproj" Id="a8765c72-1315-4a4f-bf7c-d11c27c66ba1" />
+  </Folder>
+  <Project Path="Basket.API/Basket.API.csproj" Id="56183de9-650f-4f69-9d9b-7cc916dc91c1" />
   <Project Path="Catalog.API/Catalog.API.csproj" Id="ca953c24-ae27-4a95-be84-f1db2e4ac94a" />
+  <Project Path="Discount.API/Discount.API.csproj" Id="97ecf647-f6cf-44df-8ea1-becbee9ee7bf" />
+  <Project Path="Discount.GrpcApi/Discount.GrpcApi.csproj" Id="31f705b4-d9b1-477d-a32d-2ed549ede494" />
 </Solution>
